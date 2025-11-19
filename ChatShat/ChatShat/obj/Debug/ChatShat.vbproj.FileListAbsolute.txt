@@ -1,0 +1,70 @@
+D:\Books\Programming\VB Projects\ChatShat\ChatShat\bin\Debug\ChatShat.exe.config
+D:\Books\Programming\VB Projects\ChatShat\ChatShat\bin\Debug\ChatShat.exe
+D:\Books\Programming\VB Projects\ChatShat\ChatShat\bin\Debug\ChatShat.pdb
+D:\Books\Programming\VB Projects\ChatShat\ChatShat\bin\Debug\ChatShat.xml
+D:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.Resources.resources
+D:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.vbproj.GenerateResource.Cache
+D:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.exe
+D:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.xml
+D:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.pdb
+D:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.chat_window.resources
+D:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.main.resources
+D:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.image_dp.resources
+D:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.editprof.resources
+D:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.frndprof.resources
+D:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.pm_form.resources
+D:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.viewpm.resources
+E:\Books\Programming\VB Projects\ChatShat\ChatShat\bin\Debug\ChatShat.exe.config
+E:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.exe
+E:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.xml
+E:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.pdb
+E:\Books\Programming\VB Projects\ChatShat\ChatShat\bin\Debug\ChatShat.exe
+E:\Books\Programming\VB Projects\ChatShat\ChatShat\bin\Debug\ChatShat.pdb
+E:\Books\Programming\VB Projects\ChatShat\ChatShat\bin\Debug\ChatShat.xml
+E:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.chat_window.resources
+E:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.editprof.resources
+E:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.frndprof.resources
+E:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.image_dp.resources
+E:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.main.resources
+E:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.Resources.resources
+E:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.pm_form.resources
+E:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.viewpm.resources
+E:\Books\Programming\VB Projects\ChatShat\ChatShat\obj\Debug\ChatShat.vbproj.GenerateResource.Cache
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\bin\Debug\ChatShat.exe.config
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\obj\Debug\ChatShat.exe
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\obj\Debug\ChatShat.xml
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\obj\Debug\ChatShat.pdb
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\bin\Debug\ChatShat.exe
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\bin\Debug\ChatShat.pdb
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\bin\Debug\ChatShat.xml
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\bin\Debug\MySql.Data.dll
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\obj\Debug\ChatShat.vbprojResolveAssemblyReference.cache
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\obj\Debug\ChatShat.chat_window.resources
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\obj\Debug\ChatShat.editprof.resources
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\obj\Debug\ChatShat.frndprof.resources
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\obj\Debug\ChatShat.image_dp.resources
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\obj\Debug\ChatShat.main.resources
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\obj\Debug\ChatShat.Resources.resources
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\obj\Debug\ChatShat.pm_form.resources
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\obj\Debug\ChatShat.viewpm.resources
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\obj\Debug\ChatShat.vbproj.GenerateResource.Cache
+D:\Development\VB\ChatShat Source Code\ChatShat\ChatShat\obj\Debug\ChatShat.dblogindetails.resources
+F:\Sem.4\extra vs code\ChatShat\ChatShat\bin\Debug\ChatShat.exe.config
+F:\Sem.4\extra vs code\ChatShat\ChatShat\bin\Debug\ChatShat.exe
+F:\Sem.4\extra vs code\ChatShat\ChatShat\bin\Debug\ChatShat.pdb
+F:\Sem.4\extra vs code\ChatShat\ChatShat\bin\Debug\ChatShat.xml
+F:\Sem.4\extra vs code\ChatShat\ChatShat\obj\Debug\ChatShat.vbprojResolveAssemblyReference.cache
+F:\Sem.4\extra vs code\ChatShat\ChatShat\obj\Debug\ChatShat.chat_window.resources
+F:\Sem.4\extra vs code\ChatShat\ChatShat\obj\Debug\ChatShat.dblogindetails.resources
+F:\Sem.4\extra vs code\ChatShat\ChatShat\obj\Debug\ChatShat.editprof.resources
+F:\Sem.4\extra vs code\ChatShat\ChatShat\obj\Debug\ChatShat.frndprof.resources
+F:\Sem.4\extra vs code\ChatShat\ChatShat\obj\Debug\ChatShat.image_dp.resources
+F:\Sem.4\extra vs code\ChatShat\ChatShat\obj\Debug\ChatShat.main.resources
+F:\Sem.4\extra vs code\ChatShat\ChatShat\obj\Debug\ChatShat.Resources.resources
+F:\Sem.4\extra vs code\ChatShat\ChatShat\obj\Debug\ChatShat.pm_form.resources
+F:\Sem.4\extra vs code\ChatShat\ChatShat\obj\Debug\ChatShat.viewpm.resources
+F:\Sem.4\extra vs code\ChatShat\ChatShat\obj\Debug\ChatShat.vbproj.GenerateResource.Cache
+F:\Sem.4\extra vs code\ChatShat\ChatShat\obj\Debug\ChatShat.vbproj.CoreCompileInputs.cache
+F:\Sem.4\extra vs code\ChatShat\ChatShat\obj\Debug\ChatShat.exe
+F:\Sem.4\extra vs code\ChatShat\ChatShat\obj\Debug\ChatShat.xml
+F:\Sem.4\extra vs code\ChatShat\ChatShat\obj\Debug\ChatShat.pdb

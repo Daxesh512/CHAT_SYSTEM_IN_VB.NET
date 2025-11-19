@@ -1,0 +1,29 @@
+CHAT SYSTEM V.1.0
+
+**You can create your own id or just use one of id given below**
+
+-USERNAME : code
+
+PASSWORD : code0
+
+-USERNAME : mark
+
+PASSWORD : mark
+
+-USERNAME : harry
+
+PASSWORD : harry
+
+DON'T FORGET TO RUN MYSQL USING XAMP!!OTHERWISE THE SYSTEM WON'T RUN!!
+
+
+***** IF YOU FIND ANY ERRORS OR ANY PROBLEMS RELATED THIS PROGRAM, FEEL FREE TO CONTACT US *****  
+
+
+***** LEAVE A COMMENT IF YOU LOVED OUR WORK *****
+
+
+***** FOR MORE PROJECTS :- https://code-projects.org/c/project/ *****
+
+
+THANK YOU FOR DOWNLOADING :) 
